@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "growww-pulse"
+version = "0.1.0"
+description = "Weekly Google Play review pulse for Groww"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "httpx>=0.27.0",
+    "numpy>=1.26.0",
+    "scikit-learn>=1.4.0",
+    "umap-learn>=0.5.5",
+    "hdbscan>=0.8.33",
+    "pyyaml>=6.0.1",
+    "pydantic>=2.5.0",
+    "google-play-scraper>=1.2.7",
+    "langdetect>=1.0.9",
+    "sentence-transformers>=3.0.0",
+    "groq>=0.11.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+ui = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "python-docx>=1.1.0",
+]
+
+[project.scripts]
+pulse = "pulse.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

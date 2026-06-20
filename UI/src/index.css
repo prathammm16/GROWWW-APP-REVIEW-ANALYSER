@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-pulse-border;
+  }
+
+  body {
+    @apply bg-pulse-bg text-pulse-text antialiased;
+    margin: 0;
+    height: 100%;
+    overflow: hidden;
+  }
+
+  html,
+  #root {
+    height: 100%;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply rounded-full bg-pulse-border;
+  }
+}
+
+@layer components {
+  .card {
+    @apply rounded-xl border border-pulse-border bg-pulse-card;
+  }
+
+  .stat-label {
+    @apply text-xs font-medium uppercase tracking-wider text-pulse-muted;
+  }
+
+  .badge {
+    @apply inline-flex items-center rounded-md px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide;
+  }
+}

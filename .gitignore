@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+.env
+
+# Data and runtime artifacts
+data/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Node / MCP servers
+node_modules/
+mcp-servers/*/dist/
+mcp-servers/*/.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test / coverage
+.pytest_cache/
+.coverage
+htmlcov/

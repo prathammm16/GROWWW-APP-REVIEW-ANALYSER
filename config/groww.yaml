@@ -1,0 +1,37 @@
+product: groww
+display_name: Groww
+google_play:
+  app_id: com.nextbillion.groww
+  package_url: https://play.google.com/store/apps/details?id=com.nextbillion.groww
+review_window_weeks: 10
+ingestion:
+  lang: en
+  country: in
+  page_size: 200
+  max_pages: 50
+  request_delay_seconds: 0.5
+  max_retries: 3
+  retry_backoff_seconds: 1.0
+  min_word_count: 8
+  required_language: en
+analysis:
+  max_reviews: 5000
+  top_themes: 5
+  embedding_model: BAAI/bge-small-en-v1.5
+  llm_provider: groq
+  llm_model: llama-3.3-70b-versatile
+  max_tokens_per_run: 15000
+  max_chars_per_review: 300
+  reviews_per_cluster: 20
+  groq_tpm_limit: 12000
+  groq_rpm_limit: 30
+delivery:
+  doc_title: "Weekly Review Pulse — Groww"
+  document_id: ""
+  email_recipients:
+    - product-leads@example.com
+    - support-leads@example.com
+  email_mode: draft
+safety:
+  pii_scrub: true
+  min_quote_length: 20
