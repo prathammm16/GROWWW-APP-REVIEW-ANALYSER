@@ -51,3 +51,17 @@ Open [http://localhost:5173](http://localhost:5173)
 - `data/clusters/{iso_week}/` — cluster snapshot
 - `data/analysis/{iso_week}/` — themes + metadata
 - `data/reports/{iso_week}/` — `report.json` + `report.md`
+
+
+## Scope, safety, and contribution notes
+
+A weekly review-analysis workflow for Groww Google Play reviews, with local embedding/clustering, optional LLM summarization, report rendering, and Google Docs/Gmail delivery.
+
+- Keep credentials and populated environment files out of version control.
+- Verify third-party API, dataset, and asset terms independently.
+- Review [SECURITY.md](SECURITY.md) before reporting a vulnerability.
+- Read [CONTRIBUTING.md](CONTRIBUTING.md) before proposing changes.
+
+## Licence
+
+Original repository code and documentation are licensed under the [MIT Licence](LICENSE). This does not relicense third-party dependencies, services, datasets, or assets.
